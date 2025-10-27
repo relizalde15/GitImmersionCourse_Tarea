@@ -1,1 +1,3 @@
-Cambio diferente en master
+<<<<<<< HEAD
+Cambio diferente en ambas ramas
+>>>>>>> conflict
